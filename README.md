@@ -1,9 +1,8 @@
 # Django Testing: YaNote & YaNews
 
-![Python](https://img.shields.io/badge/python-black?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Django](https://img.shields.io/badge/django-black.svg?style=for-the-badge&logo=django&logoColor=3CB371)
-![pytest](https://img.shields.io/badge/pytest-black.svg?style=for-the-badge&logo=pytest&logoColor=white)
-![unittest](https://img.shields.io/badge/unittest-black.svg?style=for-the-badge&logo=labex&logoColor=6A5ACD)
+<!-- TECH_STACK:START layout="inline" -->
+<!-- TECH_STACK:END -->
+
 
 ## Description
 
